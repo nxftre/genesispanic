@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">无线充电打开高德</string>
+    <string name="notification_channel_name">无线充电监听</string>
+    <string name="notification_channel_desc">常驻通知仅表示监听服务正在运行</string>
+    <string name="notification_title">无线充电监听中</string>
+    <string name="notification_text">开始无线充电时自动打开高德地图</string>
+    <string name="notification_stop">停止监听</string>
+</resources>
